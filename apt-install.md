@@ -1,0 +1,1 @@
+apt update && apt install -y mc htop zip wget curl git jq net-tools gnupg2 open-iscsi
