@@ -1,0 +1,1 @@
+htpasswd -c data/basic.auth admin
